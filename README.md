@@ -1,6 +1,5 @@
-&#x20;\<div align="center">
 
-\<img width="100%" src="./profile-header.jpg" alt="Neon Green Digital Technology Header"/>
+![Neon Green Digital Technology Header](./profile-header.jpg)
 
 # Hello, World! 👋
 
@@ -8,9 +7,8 @@
 
 **Software Development | Full-Stack Engineering | Data Technology**
 
-\<a href="[https://github.com/SayaliBandvalkar](https://github.com/SayaliBandvalkar)">   \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-064E3B?style=for-the-badge&logo=github&logoColor=39FF88](https://img.shields.io/badge/GitHub-Explore%20My%20Work-064E3B?style=for-the-badge\&logo=github\&logoColor=39FF88)"/> \</a> \<a href="[https://github.com/SayaliBandvalkar?tab=repositories](https://github.com/SayaliBandvalkar?tab=repositories)">   \<img src="[https://img.shields.io/badge/Projects-View%20Repositories-008F5A?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Projects-View%20Repositories-008F5A?style=for-the-badge\&logo=git\&logoColor=white)"/> \</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-064E3B?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/SayaliBandvalkar)
+[![Projects](https://img.shields.io/badge/Projects-View%20Repositories-008F5A?style=for-the-badge&logo=git&logoColor=white)](https://github.com/SayaliBandvalkar?tab=repositories)
 
 ---
 
@@ -33,37 +31,38 @@ I enjoy exploring how different technologies work together — from frontend int
 
 ## ▣ 02 / TECHNOLOGY STACK
 
-\<div align="center">
-
 ### PROGRAMMING LANGUAGES
 
-\<img src="[https://skillicons.dev/icons?i=python,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,html,css\&theme=dark)"/>
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
 
 ### FRONTEND DEVELOPMENT
 
-\<img src="[https://skillicons.dev/icons?i=react,tailwind&theme=dark](https://skillicons.dev/icons?i=react,tailwind\&theme=dark)"/>
+![React](https://skillicons.dev/icons?i=react)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
 
 ### BACKEND DEVELOPMENT
 
-\<img src="[https://skillicons.dev/icons?i=django,flask,fastapi&theme=dark](https://skillicons.dev/icons?i=django,flask,fastapi\&theme=dark)"/>
+![Django](https://skillicons.dev/icons?i=django)
+![Flask](https://skillicons.dev/icons?i=flask)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
 
 ### DATABASES
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql&theme=dark](https://skillicons.dev/icons?i=postgres,mysql\&theme=dark)"/>
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![MySQL](https://skillicons.dev/icons?i=mysql)
 
 ### DEVELOPMENT TOOLS
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)"/>
-
-\</div>
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
 
 ---
 
 ## ▣ 03 / ENGINEERING PROJECTS
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
 
 ### ◈ DemandWise
 
@@ -76,10 +75,9 @@ An intelligent demand forecasting and inventory decision platform.
 
 **Stack:** Python · FastAPI · React
 
-\<a href="[https://github.com/SayaliBandvalkar/DemandWise](https://github.com/SayaliBandvalkar/DemandWise)">EXPLORE PROJECT ↗\</a>
+[EXPLORE PROJECT ↗](https://github.com/SayaliBandvalkar/DemandWise)
 
-\</td>
-\<td width="50%" valign="top">
+---
 
 ### ◈ Twitter Sentiment Analysis
 
@@ -92,12 +90,9 @@ A full-stack application for analysing Twitter sentiment through an interactive 
 
 **Stack:** React · Flask · Chart.js
 
-\<a href="[https://github.com/SayaliBandvalkar/twitter-sentiment-analysis](https://github.com/SayaliBandvalkar/twitter-sentiment-analysis)">EXPLORE PROJECT ↗\</a>
+[EXPLORE PROJECT ↗](https://github.com/SayaliBandvalkar/twitter-sentiment-analysis)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+---
 
 ### ◈ Car Price Prediction
 
@@ -109,10 +104,9 @@ A machine learning project focused on estimating vehicle prices using data.
 
 **Stack:** Python
 
-\<a href="[https://github.com/SayaliBandvalkar/car-price-prediction](https://github.com/SayaliBandvalkar/car-price-prediction)">EXPLORE PROJECT ↗\</a>
+[EXPLORE PROJECT ↗](https://github.com/SayaliBandvalkar/car-price-prediction)
 
-\</td>
-\<td width="50%" valign="top">
+---
 
 ### ◈ Personal Portfolio
 
@@ -124,47 +118,45 @@ A personal web portfolio showcasing development skills and projects.
 
 **Stack:** HTML · CSS · JavaScript
 
-\<a href="[https://github.com/SayaliBandvalkar/Sayali-Portfolio](https://github.com/SayaliBandvalkar/Sayali-Portfolio)">EXPLORE PROJECT ↗\</a>
-
-\</td>
-\</tr>
-\</table>
+[EXPLORE PROJECT ↗](https://github.com/SayaliBandvalkar/Sayali-Portfolio)
 
 ---
 
 ## ▣ 04 / HOW I APPROACH DEVELOPMENT
 
-\<div align="center">
+![Step 1](https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-06111C?style=for-the-badge&labelColor=064E3B)
 
-\<img src="[https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-06111C?style=for-the-badge&labelColor=064E3B](https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-06111C?style=for-the-badge\&labelColor=064E3B)"/> \<br/>\<br/> ↓ \<br/>\<br/> \<img src="[https://img.shields.io/badge/02-PLAN%20THE%20ARCHITECTURE-064E3B?style=for-the-badge](https://img.shields.io/badge/02-PLAN%20THE%20ARCHITECTURE-064E3B?style=for-the-badge)"/> \<br/>\<br/> ↓ \<br/>\<br/> \<img src="[https://img.shields.io/badge/03-DESIGN%20%26%20DEVELOP-008F5A?style=for-the-badge](https://img.shields.io/badge/03-DESIGN%20%26%20DEVELOP-008F5A?style=for-the-badge)"/> \<br/>\<br/> ↓ \<br/>\<br/> \<img src="[https://img.shields.io/badge/04-TEST%20%26%20IMPROVE-00C878?style=for-the-badge](https://img.shields.io/badge/04-TEST%20%26%20IMPROVE-00C878?style=for-the-badge)"/> \<br/>\<br/> ↓ \<br/>\<br/> \<img src="[https://img.shields.io/badge/05-BUILD%20%26%20DEPLOY-39FF88?style=for-the-badge&labelColor=06111C](https://img.shields.io/badge/05-BUILD%20%26%20DEPLOY-39FF88?style=for-the-badge\&labelColor=06111C)"/>
+↓
 
-\</div>
+![Step 2](https://img.shields.io/badge/02-PLAN%20THE%20ARCHITECTURE-064E3B?style=for-the-badge)
+
+↓
+
+![Step 3](https://img.shields.io/badge/03-DESIGN%20%26%20DEVELOP-008F5A?style=for-the-badge)
+
+↓
+
+![Step 4](https://img.shields.io/badge/04-TEST%20%26%20IMPROVE-00C878?style=for-the-badge)
+
+↓
+
+![Step 5](https://img.shields.io/badge/05-BUILD%20%26%20DEPLOY-39FF88?style=for-the-badge&labelColor=06111C)
 
 ---
 
 ## ▣ 05 / GITHUB PERFORMANCE
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=06111C&title_color=39FF88&icon_color=00C878&text_color=E6FFF2&rank_icon=github)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=06111C&title_color=39FF88&icon_color=00C878&text_color=E6FFF2&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar\&show_icons=true\&hide_border=true\&bg_color=06111C\&title_color=39FF88\&icon_color=00C878\&text_color=E6FFF2\&rank_icon=github)"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=06111C&title_color=39FF88&text_color=E6FFF2)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=06111C&title_color=39FF88&text_color=E6FFF2](https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar\&layout=compact\&hide_border=true\&bg_color=06111C\&title_color=39FF88\&text_color=E6FFF2)"/>
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=06111C&ring=39FF88&fire=00C878&currStreakLabel=39FF88&sideLabels=E6FFF2&dates=8BAA97](https://streak-stats.demolab.com?user=SayaliBandvalkar\&hide_border=true\&background=06111C\&ring=39FF88\&fire=00C878\&currStreakLabel=39FF88\&sideLabels=E6FFF2\&dates=8BAA97)"/>
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=06111C&ring=39FF88&fire=00C878&currStreakLabel=39FF88&sideLabels=E6FFF2&dates=8BAA97)
 
 ---
 
 ## ▣ 06 / CONTRIBUTION ACTIVITY
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/SayaliBandvalkar/SayaliBandvalkar/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/SayaliBandvalkar/SayaliBandvalkar/output/github-contribution-grid-snake.svg)" alt="GitHub contribution snake animation" width="100%"/>
-
-\</div>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/SayaliBandvalkar/SayaliBandvalkar/output/github-contribution-grid-snake.svg)
 
 ---
 
@@ -180,21 +172,12 @@ Every project is an opportunity to understand something new and build something 
 
 ## ▣ 08 / CONNECT
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-064E3B?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/SayaliBandvalkar)
 
-\<a href="[https://github.com/SayaliBandvalkar](https://github.com/SayaliBandvalkar)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-064E3B?style=for-the-badge&logo=github&logoColor=39FF88](https://img.shields.io/badge/GitHub-064E3B?style=for-the-badge\&logo=github\&logoColor=39FF88)"/>
-\</a>
-\<a href="[https://github.com/SayaliBandvalkar?tab=repositories](https://github.com/SayaliBandvalkar?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/My%20Repositories-008F5A?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/My%20Repositories-008F5A?style=for-the-badge\&logo=git\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
+[![My Repositories](https://img.shields.io/badge/My%20Repositories-008F5A?style=for-the-badge&logo=git&logoColor=white)](https://github.com/SayaliBandvalkar?tab=repositories)
 
 ### `IDEAS → CODE → SYSTEMS → SOLUTIONS`
 
 **Thanks for visiting my GitHub profile!** 💚
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:064E3B,100:06111C&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:39FF88,50:064E3B,100:06111C\&height=120\&section=footer)"/>
-
-\</div>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:064E3B,100:06111C&height=120&section=footer)
