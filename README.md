@@ -1,6 +1,6 @@
 &#x20;\<div align="center">
 
-\<img width="100%" src="./assets/profile-header.png" alt="Neon Green Digital Technology Header"/>
+\<img width="100%" src="./profile-header.jpg" alt="Neon Green Digital Technology Header"/>
 
 # Hello, World! 👋
 
