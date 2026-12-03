@@ -3,9 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SayaliBandvalkar?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20All-008F5A?style=for-the-badge&logo=git&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SayaliBandvalkar&label=Profile%20Views&color=00C878&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/SayaliBandvalkar?style=for-the-badge&logo=github&color=064E3B&logoColor=39FF88" />
+  <a href="https://github.com/SayaliBandvalkar"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-064E3B?style=for-the-badge&logo=github&logoColor=39FF88" /></a>
+  <a href="https://github.com/SayaliBandvalkar?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20Repositories-008F5A?style=for-the-badge&logo=git&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <a href="#-whoami">About</a> &nbsp;·&nbsp;
+  <a href="#-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#-featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#-how-i-build">Process</a> &nbsp;·&nbsp;
+  <a href="#-contribution-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#-connect">Connect</a>
 </p>
 
 ---
@@ -35,11 +43,11 @@ Technology is not just about writing code. It's about designing systems that sol
 
 | | Focus | Status |
 |---|---|---|
-| 🌐 | Full-stack web development | ![](https://img.shields.io/badge/-Exploring-00C878?style=flat-square) |
-| ⚙️ | Backend engineering & architecture | ![](https://img.shields.io/badge/-Learning-008F5A?style=flat-square) |
-| 🗄️ | Databases & data management | ![](https://img.shields.io/badge/-Working-064E3B?style=flat-square) |
-| 📊 | Data Science & analytics | ![](https://img.shields.io/badge/-Exploring-00C878?style=flat-square) |
-| 🚀 | Building practical projects | ![](https://img.shields.io/badge/-Always-39FF88?style=flat-square&labelColor=06111C) |
+| 🌐 | Full-stack web development | ![](https://img.shields.io/badge/-Working-00C878?style=flat-square) |
+| ⚙️ | Backend engineering & architecture | ![](https://img.shields.io/badge/-Working-00C878?style=flat-square) |
+| 🗄️ | Databases & data management | ![](https://img.shields.io/badge/-Working-00C878?style=flat-square) |
+| 📊 | Data Science & analytics | ![](https://img.shields.io/badge/-Working-00C878?style=flat-square) |
+| 🚀 | Building practical projects | ![](https://img.shields.io/badge/-Working-00C878?style=flat-square) |
 
 </details>
 
@@ -47,14 +55,48 @@ Technology is not just about writing code. It's about designing systems that sol
 
 ## 🧰 Tech Stack
 
-| Category | Tools |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=django,flask,fastapi&theme=dark" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" /> |
-| **Data & ML** | <img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn&theme=dark" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" /> |
+<table width="100%">
+<tr>
+<td align="center" valign="top" width="33%">
+<h4>💬 Languages</h4>
+<img src="https://img.shields.io/badge/Python-064E3B?style=flat-square&logo=python&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/JavaScript-064E3B?style=flat-square&logo=javascript&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/HTML5-064E3B?style=flat-square&logo=html5&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/CSS3-064E3B?style=flat-square&logo=css3&logoColor=39FF88" />
+</td>
+<td align="center" valign="top" width="33%">
+<h4>🎨 Frontend</h4>
+<img src="https://img.shields.io/badge/React-064E3B?style=flat-square&logo=react&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-064E3B?style=flat-square&logo=tailwindcss&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/Chart.js-064E3B?style=flat-square&logo=chartdotjs&logoColor=39FF88" />
+</td>
+<td align="center" valign="top" width="33%">
+<h4>⚙️ Backend</h4>
+<img src="https://img.shields.io/badge/Django-064E3B?style=flat-square&logo=django&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/Flask-064E3B?style=flat-square&logo=flask&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/FastAPI-064E3B?style=flat-square&logo=fastapi&logoColor=39FF88" />
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<h4>🗄️ Databases</h4>
+<img src="https://img.shields.io/badge/PostgreSQL-064E3B?style=flat-square&logo=postgresql&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/MySQL-064E3B?style=flat-square&logo=mysql&logoColor=39FF88" />
+</td>
+<td align="center" valign="top" width="33%">
+<h4>📊 Data & ML</h4>
+<img src="https://img.shields.io/badge/Pandas-064E3B?style=flat-square&logo=pandas&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/NumPy-064E3B?style=flat-square&logo=numpy&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/scikit--learn-064E3B?style=flat-square&logo=scikitlearn&logoColor=39FF88" />
+</td>
+<td align="center" valign="top" width="33%">
+<h4>🧪 Tools</h4>
+<img src="https://img.shields.io/badge/Git-064E3B?style=flat-square&logo=git&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/GitHub-064E3B?style=flat-square&logo=github&logoColor=39FF88" /><br>
+<img src="https://img.shields.io/badge/VS%20Code-064E3B?style=flat-square&logo=visualstudiocode&logoColor=39FF88" />
+</td>
+</tr>
+</table>
 
 ---
 
@@ -153,28 +195,11 @@ flowchart LR
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 Contribution Activity
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=06111C&title_color=39FF88&icon_color=00C878&text_color=E6FFF2&rank_icon=github" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=06111C&title_color=39FF88&text_color=E6FFF2" />
+  <img src="https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=06111C&ring=39FF88&fire=00C878&currStreakNum=E6FFF2&sideNums=E6FFF2&currStreakLabel=39FF88&sideLabels=E6FFF2&dates=8BAA97" alt="GitHub streak" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=06111C&ring=39FF88&fire=00C878&currStreakLabel=39FF88&sideLabels=E6FFF2&dates=8BAA97" />
-</p>
-
-<details>
-<summary><b>📈 Contribution graph</b> (click to expand)</summary>
-<br>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SayaliBandvalkar&bg_color=06111C&color=39FF88&line=00C878&point=E6FFF2&area=true&area_color=00C878&hide_border=true" width="100%" />
-</p>
-</details>
-
----
-
-## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -187,6 +212,9 @@ flowchart LR
 
 ## 📫 Connect
 
+> [!TIP]
+> Interested in data, web development or AI/ML? Explore my repositories, and feel free to open an issue or start a discussion on any project.
+
 <p align="center">
   <a href="https://github.com/SayaliBandvalkar"><img src="https://img.shields.io/badge/GitHub-064E3B?style=for-the-badge&logo=github&logoColor=39FF88" /></a>
   <a href="https://github.com/SayaliBandvalkar?tab=repositories"><img src="https://img.shields.io/badge/My%20Repositories-008F5A?style=for-the-badge&logo=git&logoColor=white" /></a>
@@ -196,5 +224,5 @@ flowchart LR
 
 <p align="center">
   <code>IDEAS → CODE → SYSTEMS → SOLUTIONS</code><br>
-  <sub>Thanks for visiting my profile! 💚</sub>
+  <sub>Thanks for visiting my profile! 💚 &nbsp;·&nbsp; <a href="#">Back to top ↑</a></sub>
 </p>
