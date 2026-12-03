@@ -55,48 +55,45 @@ Technology is not just about writing code. It's about designing systems that sol
 
 ## 🧰 Tech Stack
 
-<table width="100%">
-<tr>
-<td align="center" valign="top" width="33%">
+<div align="center">
+
 <h4>💬 Languages</h4>
-<img src="https://img.shields.io/badge/Python-064E3B?style=flat-square&logo=python&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/JavaScript-064E3B?style=flat-square&logo=javascript&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/HTML5-064E3B?style=flat-square&logo=html5&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/CSS3-064E3B?style=flat-square&logo=css3&logoColor=39FF88" />
-</td>
-<td align="center" valign="top" width="33%">
+
+<img src="https://img.shields.io/badge/Python-064E3B?style=for-the-badge&logo=python&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/JavaScript-064E3B?style=for-the-badge&logo=javascript&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/HTML5-064E3B?style=for-the-badge&logo=html5&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/CSS3-064E3B?style=for-the-badge&logo=css3&logoColor=39FF88" />
+
 <h4>🎨 Frontend</h4>
-<img src="https://img.shields.io/badge/React-064E3B?style=flat-square&logo=react&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-064E3B?style=flat-square&logo=tailwindcss&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/Chart.js-064E3B?style=flat-square&logo=chartdotjs&logoColor=39FF88" />
-</td>
-<td align="center" valign="top" width="33%">
+
+<img src="https://img.shields.io/badge/React-064E3B?style=for-the-badge&logo=react&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-064E3B?style=for-the-badge&logo=tailwindcss&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/Chart.js-064E3B?style=for-the-badge&logo=chartdotjs&logoColor=39FF88" />
+
 <h4>⚙️ Backend</h4>
-<img src="https://img.shields.io/badge/Django-064E3B?style=flat-square&logo=django&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/Flask-064E3B?style=flat-square&logo=flask&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/FastAPI-064E3B?style=flat-square&logo=fastapi&logoColor=39FF88" />
-</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%">
+
+<img src="https://img.shields.io/badge/Django-064E3B?style=for-the-badge&logo=django&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/Flask-064E3B?style=for-the-badge&logo=flask&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/FastAPI-064E3B?style=for-the-badge&logo=fastapi&logoColor=39FF88" />
+
 <h4>🗄️ Databases</h4>
-<img src="https://img.shields.io/badge/PostgreSQL-064E3B?style=flat-square&logo=postgresql&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/MySQL-064E3B?style=flat-square&logo=mysql&logoColor=39FF88" />
-</td>
-<td align="center" valign="top" width="33%">
+
+<img src="https://img.shields.io/badge/PostgreSQL-064E3B?style=for-the-badge&logo=postgresql&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/MySQL-064E3B?style=for-the-badge&logo=mysql&logoColor=39FF88" />
+
 <h4>📊 Data & ML</h4>
-<img src="https://img.shields.io/badge/Pandas-064E3B?style=flat-square&logo=pandas&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/NumPy-064E3B?style=flat-square&logo=numpy&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/scikit--learn-064E3B?style=flat-square&logo=scikitlearn&logoColor=39FF88" />
-</td>
-<td align="center" valign="top" width="33%">
+
+<img src="https://img.shields.io/badge/Pandas-064E3B?style=for-the-badge&logo=pandas&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/NumPy-064E3B?style=for-the-badge&logo=numpy&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/scikit--learn-064E3B?style=for-the-badge&logo=scikitlearn&logoColor=39FF88" />
+
 <h4>🧪 Tools</h4>
-<img src="https://img.shields.io/badge/Git-064E3B?style=flat-square&logo=git&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/GitHub-064E3B?style=flat-square&logo=github&logoColor=39FF88" /><br>
-<img src="https://img.shields.io/badge/VS%20Code-064E3B?style=flat-square&logo=visualstudiocode&logoColor=39FF88" />
-</td>
-</tr>
-</table>
+
+<img src="https://img.shields.io/badge/Git-064E3B?style=for-the-badge&logo=git&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/GitHub-064E3B?style=for-the-badge&logo=github&logoColor=39FF88" />
+<img src="https://img.shields.io/badge/VS%20Code-064E3B?style=for-the-badge&logo=visualstudiocode&logoColor=39FF88" />
+
+</div>
 
 ---
 
@@ -109,17 +106,14 @@ Technology is not just about writing code. It's about designing systems that sol
 ### 📦 [DemandWise](https://github.com/SayaliBandvalkar/DemandWise)
 Intelligent **demand forecasting and inventory decision** platform.
 
-`Python` `FastAPI` `React`
-
-<details>
-<summary>▸ What it does</summary>
-
 - Demand forecasting
 - Inventory management concepts
 - Supply chain simulations
 - Data-driven insights
 
-</details>
+`Python` `FastAPI` `React`
+
+[**Explore project ↗**](https://github.com/SayaliBandvalkar/DemandWise)
 
 </td>
 <td width="50%" valign="top">
@@ -127,17 +121,14 @@ Intelligent **demand forecasting and inventory decision** platform.
 ### 🐦 [Twitter Sentiment Analysis](https://github.com/SayaliBandvalkar/twitter-sentiment-analysis)
 Full-stack app that analyses **Twitter sentiment** through an interactive UI.
 
-`React` `Flask` `Chart.js`
-
-<details>
-<summary>▸ What it does</summary>
-
 - Sentiment analysis
 - Backend integration
 - Data visualization
 - Interactive frontend
 
-</details>
+`React` `Flask` `Chart.js`
+
+[**Explore project ↗**](https://github.com/SayaliBandvalkar/twitter-sentiment-analysis)
 
 </td>
 </tr>
@@ -147,16 +138,13 @@ Full-stack app that analyses **Twitter sentiment** through an interactive UI.
 ### 🚗 [Car Price Prediction](https://github.com/SayaliBandvalkar/car-price-prediction)
 Machine learning project that **estimates vehicle prices** from data.
 
-`Python` `Machine Learning`
-
-<details>
-<summary>▸ What it does</summary>
-
 - Data preprocessing
 - Predictive modelling
 - Machine learning
 
-</details>
+`Python` `Machine Learning`
+
+[**Explore project ↗**](https://github.com/SayaliBandvalkar/car-price-prediction)
 
 </td>
 <td width="50%" valign="top">
@@ -164,16 +152,13 @@ Machine learning project that **estimates vehicle prices** from data.
 ### 🌐 [Personal Portfolio](https://github.com/SayaliBandvalkar/Sayali-Portfolio)
 Personal website showcasing **skills and projects**.
 
-`HTML` `CSS` `JavaScript`
-
-<details>
-<summary>▸ What it does</summary>
-
 - Web interface development
 - Responsive layouts
 - Project presentation
 
-</details>
+`HTML` `CSS` `JavaScript`
+
+[**Explore project ↗**](https://github.com/SayaliBandvalkar/Sayali-Portfolio)
 
 </td>
 </tr>
