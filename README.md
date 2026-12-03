@@ -1,135 +1,138 @@
-\<!-- ================================================= -->
 
-\<!-- SAYALI BANDVALKAR | AI & DATA SCIENCE PROFILE -->
 
-\<!-- ================================================= -->
+\<!-- ====================================================== -->
+
+\<!-- SAYALI BANDVALKAR | DATA SCIENCE PROFILE -->
+
+\<!-- THEME: MIDNIGHT PURPLE + LAVENDER -->
+
+\<!-- ====================================================== -->
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:103B70,100:087CA7&height=220&section=header&text=SAYALI%20BANDVALKAR&fontSize=42&fontColor=EAF6FF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20TECHNOLOGY&descSize=13&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:071426,50:103B70,100:087CA7\&height=220\&section=header\&text=SAYALI%20BANDVALKAR\&fontSize=42\&fontColor=EAF6FF\&fontAlignY=38\&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20TECHNOLOGY\&descSize=13\&descAlignY=60\&animation=fadeIn)" width="100%" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,40:25164A,100:7047C8&height=230&section=header&text=SAYALI%20BANDVALKAR&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=59&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1020,40:25164A,100:7047C8\&height=230\&section=header\&text=SAYALI%20BANDVALKAR\&fontSize=43\&fontColor=FFFFFF\&fontAlignY=38\&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20MACHINE%20LEARNING\&descSize=14\&descAlignY=59\&animation=fadeIn)" />
 
 # Hello, I'm Sayali! 👋
 
-### `Turning Data Into Intelligence. Turning Ideas Into Reality.`
+### `Explore Data. Discover Patterns. Create Insights.`
 
-**Data Scientist | AI/ML Enthusiast | Web Developer**
+**Data Science | Data Analytics | Machine Learning | Technology**
 
 \<a href="[https://github.com/SayaliBandvalkar](https://github.com/SayaliBandvalkar)">
-\<img src="[https://img.shields.io/badge/GitHub-SayaliBandvalkar-101B30?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-SayaliBandvalkar-101B30?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-7047C8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-7047C8?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
-
 \<a href="[https://github.com/SayaliBandvalkar?tab=repositories](https://github.com/SayaliBandvalkar?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Explore-My_Projects-087CA7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-My_Projects-087CA7?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Repositories-25164A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repositories-25164A?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
 \</div>
 
 ---
 
-## 🧬 01. About Me
+## ◈ 01 / ABOUT ME
 
-I'm interested in the intersection of **Data Science, Artificial Intelligence and Software Engineering**.
+I'm interested in discovering how data, technology and analytical thinking can solve real-world problems.
 
-I enjoy exploring data, experimenting with machine learning models, developing intelligent applications and turning complex ideas into practical solutions.
+My interests span **Data Science, Data Analytics, Machine Learning and Software Development**. I enjoy working with datasets, identifying patterns, building predictive models and transforming analytical results into meaningful visual insights.
 
-- 🧠 Exploring Artificial Intelligence and Machine Learning.
-- 📊 Working with data analysis, visualization and predictive modeling.
-- 💻 Developing interactive web applications and backend systems.
-- 🔍 Interested in intelligent systems and real-world problem solving.
-- 🚀 Always learning, experimenting and building something new.
+- 📊 Exploring data analysis and statistical concepts.
+- 🧠 Learning machine learning and predictive modelling.
+- 📈 Interested in data visualization and analytical storytelling.
+- 💻 Developing applications that combine data and technology.
+- 🔍 Curious about patterns, trends and the stories hidden in data.
+- 🚀 Continuously learning and building practical projects.
 
-> My goal is to combine analytical thinking with engineering to build technology that makes a difference.
+> Data is more than numbers. It's a way to understand problems, discover possibilities and make better decisions.
 
 ---
 
-## ⚡ 02. Technology Universe
+## ◈ 02 / DATA & TECHNOLOGY STACK
 
 \<div align="center">
 
-### PROGRAMMING
+### PROGRAMMING LANGUAGES
 
-\<img src="[https://skillicons.dev/icons?i=python,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,html,css\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=python,r,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,r,js,html,css\&theme=dark)" />
 
-### DATA SCIENCE & MACHINE LEARNING
+### FRONTEND & APPLICATION DEVELOPMENT
 
-\<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark](https://skillicons.dev/icons?i=numpy,pandas,sklearn\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=react,tailwind,flask,fastapi&theme=dark](https://skillicons.dev/icons?i=react,tailwind,flask,fastapi\&theme=dark)" />
 
-### DEVELOPMENT & FRAMEWORKS
+### DATABASES & DEVELOPMENT TOOLS
 
-\<img src="[https://skillicons.dev/icons?i=react,flask,fastapi,tailwind&theme=dark](https://skillicons.dev/icons?i=react,flask,fastapi,tailwind\&theme=dark)" />
-
-### DATABASES & TOOLS
-
-\<img src="[https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,git,github,vscode\&theme=dark)" />
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode\&theme=dark)" />
 
 \</div>
 
 ---
 
-## 🤖 03. Featured Intelligence Projects
+## ◈ 03 / SELECTED PROJECTS
 
-\<table> \<tr> \<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### 📈 DemandWise
+\<h3>📊 DemandWise\</h3>
 
-An intelligent inventory and demand forecasting platform.
+An intelligent demand forecasting and inventory decision platform.
 
 - Demand forecasting
-- Inventory tracking
+- Inventory insights
 - Supply chain simulations
-- Data-driven insights
+- Data-driven decision support
 
-**Tech:** Python · FastAPI · React
+**Focus:** Predictive Analytics · Forecasting
 
-\<a href="[https://github.com/SayaliBandvalkar/DemandWise](https://github.com/SayaliBandvalkar/DemandWise)">Explore Project →\</a>
+\<a href="[https://github.com/SayaliBandvalkar/DemandWise](https://github.com/SayaliBandvalkar/DemandWise)">VIEW PROJECT ↗\</a>
 
 \</td>
 \<td width="50%" valign="top">
 
-### 🧠 Twitter Sentiment Analysis
+\<h3>💬 Twitter Sentiment Analysis\</h3>
 
-A full-stack application for analyzing sentiment in Twitter data.
+A full-stack application focused on understanding sentiment in Twitter data.
 
 - Sentiment analysis
-- Data visualization
-- Interactive interface
-- Backend integration
+- Text-based insights
+- Interactive visualizations
+- Application development
 
-**Tech:** React · Flask · Chart.js
+**Focus:** Data Analytics · NLP
 
-\<a href="[https://github.com/SayaliBandvalkar/twitter-sentiment-analysis](https://github.com/SayaliBandvalkar/twitter-sentiment-analysis)">Explore Project →\</a>
+\<a href="[https://github.com/SayaliBandvalkar/twitter-sentiment-analysis](https://github.com/SayaliBandvalkar/twitter-sentiment-analysis)">VIEW PROJECT ↗\</a>
 
 \</td>
 \</tr>
 \<tr>
 \<td width="50%" valign="top">
 
-### 🚗 Car Price Prediction
+\<h3>🚘 Car Price Prediction\</h3>
 
-A machine learning project focused on predicting vehicle prices using data.
+A machine learning project exploring vehicle price prediction.
 
-- Predictive modeling
-- Data analysis
+- Data preprocessing
+- Predictive modelling
 - Machine learning
+- Price estimation
 
-**Tech:** Python
+**Focus:** Machine Learning · Regression
 
-\<a href="[https://github.com/SayaliBandvalkar/car-price-prediction](https://github.com/SayaliBandvalkar/car-price-prediction)">Explore Project →\</a>
+\<a href="[https://github.com/SayaliBandvalkar/car-price-prediction](https://github.com/SayaliBandvalkar/car-price-prediction)">VIEW PROJECT ↗\</a>
 
 \</td>
 \<td width="50%" valign="top">
 
-### 🌐 Personal Portfolio
+\<h3>🌐 Personal Portfolio\</h3>
 
-A digital space showcasing my development journey, projects and skills.
+A personal digital portfolio presenting my development work and projects.
 
-- Responsive design
-- Project showcase
 - Web development
+- Responsive interface
+- Project presentation
 
-**Tech:** HTML · CSS · JavaScript
+**Focus:** Frontend Development
 
-\<a href="[https://github.com/SayaliBandvalkar/Sayali-Portfolio](https://github.com/SayaliBandvalkar/Sayali-Portfolio)">Explore Project →\</a>
+\<a href="[https://github.com/SayaliBandvalvalkar/Sayali-Portfolio](https://github.com/SayaliBandvalvalkar/Sayali-Portfolio)">VIEW PROJECT ↗\</a>
 
 \</td>
 \</tr>
@@ -137,21 +140,47 @@ A digital space showcasing my development journey, projects and skills.
 
 ---
 
-## 📊 04. GitHub Analytics
+## ◈ 04 / THE DATA WORKFLOW
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=071426&title_color=42B9FF&icon_color=42B9FF&text_color=EAF6FF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar\&show_icons=true\&hide_border=true\&bg_color=071426\&title_color=42B9FF\&icon_color=42B9FF\&text_color=EAF6FF\&rank_icon=github)" />
+\<img src="[https://img.shields.io/badge/01-DATA%20COLLECTION-25164A?style=for-the-badge](https://img.shields.io/badge/01-DATA%20COLLECTION-25164A?style=for-the-badge)" />
+\&nbsp;→\&nbsp;
+\<img src="[https://img.shields.io/badge/02-DATA%20CLEANING-50318C?style=for-the-badge](https://img.shields.io/badge/02-DATA%20CLEANING-50318C?style=for-the-badge)" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=071426&title_color=42B9FF&text_color=EAF6FF](https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar\&layout=compact\&hide_border=true\&bg_color=071426\&title_color=42B9FF\&text_color=EAF6FF)" />
+\<br/>\<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=SayaliBandvalkar&theme=transparent&hide_border=true&background=071426&ring=42B9FF&fire=42B9FF&currStreakLabel=42B9FF&sideLabels=EAF6FF&dates=8AA7C7](https://streak-stats.demolab.com?user=SayaliBandvalkar\&theme=transparent\&hide_border=true\&background=071426\&ring=42B9FF\&fire=42B9FF\&currStreakLabel=42B9FF\&sideLabels=EAF6FF\&dates=8AA7C7)" />
+\<img src="[https://img.shields.io/badge/03-EXPLORATORY%20ANALYSIS-7047C8?style=for-the-badge](https://img.shields.io/badge/03-EXPLORATORY%20ANALYSIS-7047C8?style=for-the-badge)" />
+\&nbsp;→\&nbsp;
+\<img src="[https://img.shields.io/badge/04-MODELLING-A78BFA?style=for-the-badge](https://img.shields.io/badge/04-MODELLING-A78BFA?style=for-the-badge)" />
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/05-VISUALIZATION-8B5CF6?style=for-the-badge](https://img.shields.io/badge/05-VISUALIZATION-8B5CF6?style=for-the-badge)" />
+\&nbsp;→\&nbsp;
+\<img src="[https://img.shields.io/badge/06-INSIGHTS-EDE9FE?style=for-the-badge&labelColor=50318C](https://img.shields.io/badge/06-INSIGHTS-EDE9FE?style=for-the-badge\&labelColor=50318C)" />
 
 \</div>
 
 ---
 
-## 🐍 05. Contribution Activity
+## ◈ 05 / GITHUB STATISTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A78BFA&icon_color=A78BFA&text_color=EDE9FE&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar\&show_icons=true\&hide_border=true\&bg_color=0B1020\&title_color=A78BFA\&icon_color=A78BFA\&text_color=EDE9FE\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=0B1020&title_color=A78BFA&text_color=EDE9FE](https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar\&layout=compact\&hide_border=true\&bg_color=0B1020\&title_color=A78BFA\&text_color=EDE9FE)" />
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=0B1020&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=EDE9FE&dates=9B91B8](https://streak-stats.demolab.com?user=SayaliBandvalkar\&hide_border=true\&background=0B1020\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA\&sideLabels=EDE9FE\&dates=9B91B8)" />
+
+\</div>
+
+---
+
+## ◈ 06 / CONTRIBUTION ACTIVITY
 
 \<div align="center">
 
@@ -161,30 +190,32 @@ A digital space showcasing my development journey, projects and skills.
 
 ---
 
-## 🌐 06. Connect With Me
+## ◈ 07 / BEYOND THE DATA
+
+**Curiosity is my starting point. Analysis is my approach. Innovation is my direction.**
+
+I believe every dataset has something to reveal, every problem has something to teach, and every project is an opportunity to learn something new.
+
+---
+
+## ◈ 08 / LET'S CONNECT
 
 \<div align="center">
 
 \<a href="[https://github.com/SayaliBandvalkar](https://github.com/SayaliBandvalkar)">
-\<img src="[https://img.shields.io/badge/GitHub-101B30?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-101B30?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-25164A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-25164A?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
-\<a href="[https://github.com/SayaliBandvalkar/Sayali-Portfolio](https://github.com/SayaliBandvalkar/Sayali-Portfolio)">
-\<img src="[https://img.shields.io/badge/Portfolio-087CA7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-087CA7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
+\<a href="[https://github.com/SayaliBandvalkar?tab=repositories](https://github.com/SayaliBandvalkar?tab=repositories)">   \<img src="[https://img.shields.io/badge/My%20Repositories-7047C8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/My%20Repositories-7047C8?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<!-- Add your LinkedIn profile link here when ready -->
+\<!-- Add your LinkedIn and portfolio website links here -->
 
-\</div>
+\<br/>\<br/>
 
----
+### `DATA → PATTERNS → INSIGHTS → IMPACT`
 
-\<div align="center">
+*Thanks for visiting my little corner of the data universe.* 💜
 
-### `DATA → KNOWLEDGE → INTELLIGENCE → INNOVATION`
-
-*Curiosity drives discovery. Intelligence drives innovation.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:087CA7,50:103B70,100:071426&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:087CA7,50:103B70,100:071426\&height=110\&section=footer)" width="100%" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:7047C8,50:25164A,100:0B1020&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7047C8,50:25164A,100:0B1020\&height=120\&section=footer)" />
 
 \</div>
