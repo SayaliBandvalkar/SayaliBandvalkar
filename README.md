@@ -1,7 +1,6 @@
+ <div align="center">
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D0A,40:123B27,100:16A05D&height=230&section=header&text=SAYALI%20BANDVALKAR&fontSize=43&fontColor=E8FFF1&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20IT%20%7C%20FULL%20STACK%20DEVELOPMENT&descSize=13&descAlignY=59&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080414,40:32106B,100:9333EA&height=230&section=header&text=SAYALI%20BANDVALKAR&fontSize=43&fontColor=F3E8FF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20IT%20%7C%20FULL%20STACK%20DEVELOPMENT&descSize=13&descAlignY=59&animation=fadeIn"/>
 
 # Hello, World! 👋
 
@@ -10,10 +9,10 @@
 **Software Development | Full-Stack Engineering | Data Technology**
 
 <a href="https://github.com/SayaliBandvalkar">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-123B27?style=for-the-badge&logo=github&logoColor=39E58C"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-32106B?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 <a href="https://github.com/SayaliBandvalkar?tab=repositories">
-  <img src="https://img.shields.io/badge/Projects-View%20Repositories-176B45?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Projects-View%20Repositories-6D28D9?style=for-the-badge&logo=git&logoColor=white"/>
 </a>
 
 </div>
@@ -142,23 +141,23 @@ A personal web portfolio showcasing development skills and projects.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-14251C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-UNDERSTAND%20THE%20PROBLEM-16082E?style=for-the-badge"/>
 <br/><br/>
 ↓
 <br/><br/>
-<img src="https://img.shields.io/badge/02-PLAN%20THE%20ARCHITECTURE-176B45?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-PLAN%20THE%20ARCHITECTURE-32106B?style=for-the-badge"/>
 <br/><br/>
 ↓
 <br/><br/>
-<img src="https://img.shields.io/badge/03-DESIGN%20%26%20DEVELOP-208B58?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-DESIGN%20%26%20DEVELOP-6D28D9?style=for-the-badge"/>
 <br/><br/>
 ↓
 <br/><br/>
-<img src="https://img.shields.io/badge/04-TEST%20%26%20IMPROVE-2DBB73?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-TEST%20%26%20IMPROVE-9333EA?style=for-the-badge"/>
 <br/><br/>
 ↓
 <br/><br/>
-<img src="https://img.shields.io/badge/05-BUILD%20%26%20DEPLOY-39E58C?style=for-the-badge&labelColor=14251C"/>
+<img src="https://img.shields.io/badge/05-BUILD%20%26%20DEPLOY-C084FC?style=for-the-badge&labelColor=16082E"/>
 
 </div>
 
@@ -168,13 +167,13 @@ A personal web portfolio showcasing development skills and projects.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=080D0A&title_color=39E58C&icon_color=39E58C&text_color=E8FFF1&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SayaliBandvalkar&show_icons=true&hide_border=true&bg_color=080414&title_color=C084FC&icon_color=9333EA&text_color=F3E8FF&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=080D0A&title_color=39E58C&text_color=E8FFF1"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayaliBandvalkar&layout=compact&hide_border=true&bg_color=080414&title_color=C084FC&text_color=F3E8FF"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=080D0A&ring=39E58C&fire=16A05D&currStreakLabel=39E58C&sideLabels=E8FFF1&dates=8BAA97"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=080414&ring=C084FC&fire=9333EA&currStreakLabel=C084FC&sideLabels=F3E8FF&dates=A78BFA"/>
 
 </div>
 
@@ -205,18 +204,18 @@ Every project is an opportunity to understand something new and build something 
 <div align="center">
 
 <a href="https://github.com/SayaliBandvalkar">
-  <img src="https://img.shields.io/badge/GitHub-123B27?style=for-the-badge&logo=github&logoColor=39E58C"/>
+<img src="https://img.shields.io/badge/GitHub-32106B?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 <a href="https://github.com/SayaliBandvalkar?tab=repositories">
-  <img src="https://img.shields.io/badge/My%20Repositories-176B45?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/My%20Repositories-6D28D9?style=for-the-badge&logo=git&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 ### `IDEAS → CODE → SYSTEMS → SOLUTIONS`
 
-**Thanks for visiting my GitHub profile!** 💚
+**Thanks for visiting my GitHub profile!** 💜
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16A05D,50:123B27,100:080D0A&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:32106B,100:080414&height=120&section=footer"/>
 
 </div>
