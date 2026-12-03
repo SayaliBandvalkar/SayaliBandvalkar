@@ -12,7 +12,6 @@
   <a href="#-tech-stack">Tech Stack</a> &nbsp;·&nbsp;
   <a href="#-featured-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#-how-i-build">Process</a> &nbsp;·&nbsp;
-  <a href="#-contribution-activity">Activity</a> &nbsp;·&nbsp;
   <a href="#-connect">Connect</a>
 </p>
 
@@ -162,6 +161,22 @@ Personal website showcasing **skills and projects**.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔐 [FedSecure](https://github.com/SayaliBandvalkar/fedsecure)
+A **federated learning and security** focused project.
+
+- Federated learning
+- Privacy and security focus
+- Machine learning
+
+`Python` `Federated Learning`
+
+[**Explore project ↗**](https://github.com/SayaliBandvalkar/fedsecure)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -177,21 +192,6 @@ flowchart LR
     D --> E([🚀 Build &<br/>deploy])
     D -. iterate .-> C
 ```
-
----
-
-## 🔥 Contribution Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SayaliBandvalkar&hide_border=true&background=06111C&ring=39FF88&fire=00C878&currStreakNum=E6FFF2&sideNums=E6FFF2&currStreakLabel=39FF88&sideLabels=E6FFF2&dates=8BAA97" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SayaliBandvalkar/SayaliBandvalkar/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/SayaliBandvalkar/SayaliBandvalkar/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
 
 ---
 
